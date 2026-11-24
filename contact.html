@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | NexaWeb Technologies</title>
+
+    <meta name="description" content="Contact NexaWeb Technologies to discuss your website, e-commerce or custom software project.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <img src="assets/nexaweb-primary-logo.svg"
+                 alt="NexaWeb Technologies">
+        </a>
+
+        <nav class="navbar" id="navbar" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html" class="active" aria-current="page">Contact</a>
+        </nav>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-controls="navbar"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
+
+            <div class="contact-hero-content">
+
+                <p class="eyebrow">LET'S CONNECT</p>
+
+                <h1>
+                    Every great project
+                    starts with a
+                    <span>conversation.</span>
+                </h1>
+
+                <p>
+                    Have an idea, a business challenge or a digital
+                    project in mind? Tell us about it. We'd love
+                    to explore the possibilities with you.
+                </p>
+
+                <a href="#project-enquiry" class="contact-hero-link">
+                    Tell us about your project
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+            <div class="contact-hero-decoration">
+
+                <div class="contact-decoration-circle"></div>
+
+                <div class="contact-decoration-content">
+                    <span>LET'S BUILD</span>
+                    <h2>WHAT'S<br>NEXT?</h2>
+                    <span>IDEAS INTO EXPERIENCES</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT INFORMATION -->
+        <section class="contact-information">
+
+            <div class="contact-info-heading">
+
+                <p class="eyebrow">GET IN TOUCH</p>
+
+                <h2>
+                    We'd like to hear
+                    <span>from you.</span>
+                </h2>
+
+                <p>
+                    Whether you are starting from scratch or
+                    improving an existing website, let's talk
+                    about what you need.
+                </p>
+
+            </div>
+
+            <div class="contact-info-grid">
+
+                <article class="contact-info-card contact-email-card">
+
+                    <span class="contact-info-icon">@</span>
+
+                    <p class="contact-info-label">EMAIL US</p>
+
+                    <h3>Start with an email.</h3>
+
+                    <p>
+                        Send us your questions or project enquiries.
+                    </p>
+
+                    <a href="mailto:hello@nexaweb.co.za">
+                        hello@nexaweb.co.za →
+                    </a>
+
+                </article>
+
+
+                <article class="contact-info-card">
+
+                    <span class="contact-info-icon">01</span>
+
+                    <p class="contact-info-label">PROJECT ENQUIRIES</p>
+
+                    <h3>Share your idea.</h3>
+
+                    <p>
+                        Tell us about your website, application
+                        or business requirements.
+                    </p>
+
+                </article>
+
+
+                <article class="contact-info-card">
+
+                    <span class="contact-info-icon">02</span>
+
+                    <p class="contact-info-label">OUR MARKET</p>
+
+                    <h3>Local and international.</h3>
+
+                    <p>
+                        We aim to work with businesses and
+                        individuals in South Africa and abroad.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT ENQUIRY -->
+        <section class="contact-enquiry-section" id="project-enquiry">
+
+            <div class="contact-enquiry-intro">
+
+                <p class="eyebrow">YOUR IDEA STARTS HERE</p>
+
+                <h2>
+                    Tell us what
+                    you're planning.
+                </h2>
+
+                <p>
+                    Share a few details about your project.
+                    This will help us understand what you're
+                    looking to achieve.
+                </p>
+
+                <div class="contact-side-note">
+                    <span>01</span>
+                    <p>Share your requirements.</p>
+                </div>
+
+                <div class="contact-side-note">
+                    <span>02</span>
+                    <p>We'll understand your project goals.</p>
+                </div>
+
+                <div class="contact-side-note">
+                    <span>03</span>
+                    <p>Explore the next steps together.</p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-form-panel">
+
+                <div class="contact-form-heading">
+                    <p class="eyebrow">PROJECT ENQUIRY FORM</p>
+                    <h2>Let's get started.</h2>
+                    <p>Fields marked with * are required.</p>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">Your name *</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address *</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">What service do you need? *</label>
+
+                        <select id="service" name="service" required>
+                            <option value="">Choose a service</option>
+                            <option value="Website Development">Website Development</option>
+                            <option value="E-commerce Solutions">E-commerce Solutions</option>
+                            <option value="Custom Applications">Custom Applications</option>
+                            <option value="Website Maintenance">Website Maintenance</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Tell us about your project *</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="What would you like to build? Tell us about your goals and requirements..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Prepare Enquiry Email →
+                    </button>
+
+                    <p id="formMessage" aria-live="polite"></p>
+
+                    <p class="form-privacy-note">
+                        Your details are used to prepare an enquiry
+                        email in your email application. This form
+                        does not automatically submit or store your information.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="contact-final-cta">
+
+            <div class="contact-final-content">
+
+                <p class="eyebrow">THE NEXT STEP IS YOURS</p>
+
+                <h2>
+                    Let's turn your
+                    <span>vision into reality.</span>
+                </h2>
+
+                <p>
+                    You bring the idea. We'll explore how
+                    technology can help make it happen.
+                </p>
+
+                <a href="mailto:hello@nexaweb.co.za" class="btn-primary">
+                    Email NexaWeb →
+                </a>
+
+            </div>
+
+            <div class="contact-final-decoration">
+                <span>N</span>
+                <p>NEXAWEB TECHNOLOGIES</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 NexaWeb Technologies.
+            All rights reserved.
+        </p>
+
+        <p>
+            Building digital experiences that grow businesses.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

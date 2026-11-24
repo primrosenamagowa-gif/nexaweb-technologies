@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">NexaWeb Technologies</title>
+  <desc id="desc">Geometric emerald and champagne gold N symbol beside the NexaWeb Technologies wordmark.</desc>
+  <defs>
+    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#23956D"/>
+      <stop offset="1" stop-color="#176B50"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E2C58F"/>
+      <stop offset="1" stop-color="#C6A66B"/>
+    </linearGradient>
+  </defs>
+  <!-- Geometric N monogram -->
+  <g transform="translate(55 48)">
+    <path d="M18 228V35L66 35L205 175V228L157 228L66 137V228Z" fill="url(#emerald)"/>
+    <path d="M157 35H205V228H157Z" fill="#176B50" opacity="0.96"/>
+    <path d="M66 35L205 175V228L18 41V35Z" fill="url(#gold)"/>
+    <path d="M18 35H66L205 175V228L18 41Z" fill="url(#emerald)"/>
+    <path d="M66 35L205 175L157 175L18 35Z" fill="url(#gold)"/>
+  </g>
+  <path d="M330 68V292" stroke="#C6A66B" stroke-width="2" opacity="0.85"/>
+  <text x="385" y="177" font-family="Montserrat, Poppins, Arial, sans-serif" font-size="112" font-weight="600" letter-spacing="-4" fill="#202522">Nexa<tspan fill="#176B50">Web</tspan></text>
+  <text x="393" y="239" font-family="Montserrat, Poppins, Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="17" fill="#C6A66B">TECHNOLOGIES</text>
+  <text x="393" y="294" font-family="Montserrat, Poppins, Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="0.2" fill="#555D57">Building digital experiences that grow businesses.</text>
+</svg>

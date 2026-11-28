@@ -34,3 +34,44 @@ navLinks.forEach(function (link) {
     });
 
 });
+
+// Handle contact form submission
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const service = document.getElementById("service").value;
+        const message = document.getElementById("message").value.trim();
+
+        const recipient = "nexawebtechnologies04@gmail.com";
+
+        const subject = encodeURIComponent(
+            "New NexaWeb Enquiry - " + service
+        );
+
+        const body = encodeURIComponent(
+            "Name: " + name + "\n" +
+            "Email: " + email + "\n" +
+            "Service: " + service + "\n\n" +
+            "Project Details:\n" + message
+        );
+
+        const mailtoLink =
+            "mailto:" + recipient +
+            "?subject=" + subject +
+            "&body=" + body;
+
+        document.getElementById("formMessage").textContent =
+            "Your email application should open with your enquiry prepared.";
+
+        window.location.href = mailtoLink;
+
+    });
+
+}
